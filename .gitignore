@@ -1,0 +1,16 @@
+# Build artifacts
+solver/obj/
+*.o
+
+# Compiled binaries
+test_runner
+test_nccl_runner
+muggle
+
+# Editor/IDE files
+.vscode/
+*.swp
+*~
+
+# macOS
+.DS_Store
