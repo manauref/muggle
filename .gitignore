@@ -1,11 +1,7 @@
 # Build artifacts
 solver/obj/
+solver/bin/
 *.o
-
-# Compiled binaries
-test_runner
-test_nccl_runner
-muggle
 
 # Editor/IDE files
 .vscode/
